@@ -1,0 +1,5 @@
+{
+  "name": "Azure Provisioning Site",
+  "description": "An intelligent cloud architect assistant to help you design and provision Azure resources through a modern chat interface, featuring a real-time dashboard for your cloud infrastructure.",
+  "requestFramePermissions": []
+}
